@@ -1,3 +1,4 @@
+
 # Controle de velocidade de motor CC com PWM e 555 ⚙️
 
 Projeto de **Eletrônica Geral Industrial** para controlar a velocidade de um motor de corrente contínua com um potenciômetro. O temporizador 555 gera os pulsos e um MOSFET de canal N chaveia a corrente do motor. No esquema, o 555 recebe **12 V** e o motor recebe pulsos da fonte de **5 V**. As duas fontes compartilham o GND.
@@ -52,6 +53,9 @@ Os três diodos da montagem são **1N4007**. No arquivo original, o Falstad usa 
 
 ## Demonstração na bancada 🎥
 
-O vídeo mostra o ajuste do potenciômetro na protoboard. A peça presa ao eixo do motor amarelo facilita acompanhar a rotação enquanto o ajuste muda. [Assistir à demonstração](midia/demonstracao.mp4)
+https://github.com/user-attachments/assets/9fc6386b-3d66-4d6b-b877-1b598a67fdc6
+
+O vídeo mostra o ajuste do potenciômetro na protoboard. A peça presa ao eixo do motor amarelo facilita acompanhar a rotação enquanto o ajuste muda.
+
 
 **Folhas de dados** · [Temporizador NE555 — Texas Instruments](https://www.ti.com/product/NE555) · [Diodo 1N4007 — Vishay](https://www.vishay.com/docs/88503/1n4001.pdf)
